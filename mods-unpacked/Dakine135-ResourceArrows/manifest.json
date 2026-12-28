@@ -1,0 +1,60 @@
+{
+	"name": "ResourceArrows",
+	"namespace": "Dakine135",
+	"version_number": "1.0.0",
+	"description": "Points to off-screen resources, caves, chambers and items you have already uncovered.",
+	"website_url": "",
+	"dependencies": [],
+	"extra": {
+		"godot": {
+			"authors": [
+				"Dakine135"
+			],
+			"optional_dependencies": [],
+			"compatible_game_version": [
+				"5.0.8"
+			],
+			"compatible_mod_loader_version": [
+				"7.0.1"
+			],
+			"incompatibilities": [],
+			"load_before": [],
+			"tags": [],
+			"config_schema": {
+				"$schema": "https://json-schema.org/draft/2020-12/schema",
+				"title": "Config",
+				"description": "Off-screen arrows",
+				"type": "object",
+				"properties": {
+					"show_ore": {
+						"type": "boolean",
+						"default": true,
+						"title": "Ore still in the rock"
+					},
+					"show_drops": {
+						"type": "boolean",
+						"default": true,
+						"title": "Mined resources and items lying around"
+					},
+					"show_caves": {
+						"type": "boolean",
+						"default": true,
+						"title": "Caves"
+					},
+					"show_chambers": {
+						"type": "boolean",
+						"default": true,
+						"title": "Chambers"
+					},
+					"hide": {
+						"type": "string",
+						"default": "",
+						"title": "Kinds to hide, separated by commas, e.g. sand, PortalCave"
+					}
+				}
+			},
+			"description_rich": "",
+			"image": null
+		}
+	}
+}

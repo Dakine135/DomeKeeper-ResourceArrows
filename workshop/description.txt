@@ -1,0 +1,31 @@
+Arrows at the edge of your screen point to the resources you found and left behind.
+
+[b]Works on its own. No other mods needed.[/b] Works in solo, split screen and online co-op.
+
+[h1]What it points to[/h1]
+[list]
+[*] iron, water and cobalt still in the rock
+[*] mined resources, gadgets and other items lying around
+[*] caves that still have something in them
+[*] chambers you have not emptied yet
+[/list]
+Each arrow has a picture of what it points to. Only things that have already been uncovered get one, never hidden things. Arrows disappear when the thing is on screen, very far away, carried or used up, and while you are in the dome. In split screen every player gets their own.
+
+[h1]Settings[/h1]
+Turn arrows off by group, or hide single kinds, in
+%APPDATA%\Godot\app_userdata\Dome Keeper\mod_configs\Dakine135-ResourceArrows\default.json
+Example: "hide": "sand, PortalCave" (the game calls cobalt "sand"). Restart the game afterwards.
+
+[h1]Good to know[/h1]
+[list]
+[*] Dome Keeper 5 currently loads mods only on its staging version: right-click the game in Steam > Properties > Betas > staging
+[*] In online co-op every player needs the same mods and versions enabled
+[*] Turn this mod off to play Prestige
+[*] Visual only: it changes no game rules or saves
+[*] Replaces OffScreenResourceIndicators; do not use both
+[*] For teammates' names and depth, see [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3865140125]Player Labels[/url]
+[/list]
+
+[h1]Credits[/h1]
+Based on [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3524099344]OffScreenResourceIndicators[/url] by Abevol, which continues the original by Gelulacus.
+Free software under the GPL-3.0 licence; the full source is inside the mod.
