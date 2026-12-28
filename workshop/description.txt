@@ -29,3 +29,5 @@ Example: "hide": "sand, PortalCave" (the game calls cobalt "sand"). Restart the 
 [h1]Credits[/h1]
 Based on [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3524099344]OffScreenResourceIndicators[/url] by Abevol, which continues the original by Gelulacus.
 Free software under the GPL-3.0 licence; the full source is inside the mod.
+
+Source code: [url=https://github.com/Dakine135/DomeKeeper-ResourceArrows]GitHub[/url]

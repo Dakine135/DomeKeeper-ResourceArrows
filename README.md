@@ -2,6 +2,8 @@
 
 A Dome Keeper 5 mod: arrows at the edge of your screen point to the resources you found and left behind.
 
+**[Get it on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865237800)**
+
 ![Resource Arrows](workshop/cover.png)
 
 It points to:
@@ -18,6 +20,8 @@ Works on its own in solo, split screen and online co-op. Visual only: it changes
 ## Install
 
 Dome Keeper 5 currently loads mods only on its staging version: in Steam, right-click the game > Properties > Betas > `staging`.
+
+Then subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865237800), or by hand:
 
 1. Run `python build.py`.
 2. Create a `mods` folder beside `domekeeper.exe` and put `dist/Dakine135-ResourceArrows.zip` in it, still zipped.
